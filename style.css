@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Flashcard Quiz App</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <header>
+      <p>CodeAlpha Internship Project</p>
+      <h1>Flashcard Quiz App</h1>
+    </header>
+
+    <section class="card-section">
+      <div class="flashcard">
+        <h2 id="cardQuestion">Question will appear here</h2>
+        <p id="cardAnswer" class="hidden">Answer will appear here</p>
+      </div>
+      <div class="actions">
+        <button onclick="previousCard()">Previous</button>
+        <button onclick="showAnswer()">Show Answer</button>
+        <button onclick="nextCard()">Next</button>
+      </div>
+      <p id="counter"></p>
+    </section>
+
+    <section class="form-section">
+      <h2>Add / Edit Flashcard</h2>
+      <input type="text" id="questionInput" placeholder="Enter question" />
+      <input type="text" id="answerInput" placeholder="Enter answer" />
+      <button onclick="saveFlashcard()" id="saveBtn">Add Flashcard</button>
+    </section>
+
+    <section class="list-section">
+      <h2>Your Flashcards</h2>
+      <div id="flashcardList"></div>
+    </section>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
